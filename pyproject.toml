@@ -1,0 +1,12 @@
+[project]
+name = "staging-hole-source-20260409-gaia"
+version = "1.0.0"
+description = "Staging E2E source package for Gaia hole smoke tests"
+dependencies = [
+  "gaia-lang>=0.1.0",
+]
+
+[tool.gaia]
+namespace = "github"
+type = "knowledge-package"
+uuid = "ac12741d-fdf3-461a-8938-bdf4bff990f8"
